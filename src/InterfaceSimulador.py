@@ -1,5 +1,5 @@
 from .ClienteSistema import PropostaEmprestimo
-from .IASimuladorDeImprestimo import IAFinanceira
+from .ModeloFinal import IAFinanceira
 import customtkinter as ctk
 from .GerenciadorDeDados import GerenciarDados
 
